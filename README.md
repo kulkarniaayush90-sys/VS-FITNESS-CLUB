@@ -28,6 +28,9 @@ Tailwind CSS + Framer Motion + Lucide Icons.
   reception.jpg
 Missing photos are fine — SmartImage shows a branded fallback automatically.
 
+The current image set contains stock fitness photography for preview and layout purposes.
+Replace these files with approved VS Fitness Club photos before public launch.
+
 ## Verified business data used (do not change without proof)
 - VS Fitness Club, Shobhagpura, Udaipur, Rajasthan 313001
 - Phone/WhatsApp: +91 91665 45323
